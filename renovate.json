@@ -3,6 +3,10 @@
   "extends": [
     "config:best-practices"
   ],
+  "dependencyDashboard": {
+    "enabled": true
+  },
+  "internalChecksFilter": "strict",
   "assignees": ["gothicVI"],
   "pre-commit": {
     "enabled": true
@@ -13,7 +17,11 @@
   "minimumReleaseAge": "3 days",
   "packageRules": [
     {
-      "matchUpdateTypes": ["pinDigest"],
+      "matchUpdateTypes": [
+        "pin",
+        "pinDigest",
+        "lockFileMaintenance"
+      ],
       "minimumReleaseAge": null
     }
   ]
